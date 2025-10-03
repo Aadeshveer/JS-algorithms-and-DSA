@@ -1,0 +1,50 @@
+body{
+    padding: 50px;
+    color: white;
+    text-align: center;
+    background-color: black;
+    border: 10px solid grey;
+    border-radius: 25px;
+    margin-left: auto;
+    font-size: large;
+    margin-right: auto;
+    font-family: bahnschrift;
+    height: 400px;
+    width: 300px;
+}
+
+button{
+    color: aliceblue;
+    background-color: black;
+    border-radius: 5px;
+    border: 2px solid wheat;
+    width: 75px;
+    padding: 5px;
+}
+
+#user-input{
+    color: aliceblue;
+    background-color: black;
+    border-radius: 5px;
+    font-size: large;
+    border: 5px solid wheat;
+    width: 200px;
+    padding: 10px;
+}
+
+#results-div{
+    margin: auto;
+    width: 200px;
+    height: 75px;
+    border: 5px solid wheat;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+#buttons{
+    margin: auto;
+    border: 5px solid wheat;
+    border-radius: 5px;
+    padding: 10px;
+    width: 200px;
+}

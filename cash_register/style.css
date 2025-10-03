@@ -1,0 +1,28 @@
+body{
+    background-color: beige;
+    font-family: bahnschrift;
+    text-align: center;
+    padding-top: 10%;
+    padding-right: 20%;
+    padding-left: 20%;
+}
+
+#purchase-btn{
+    background-color: rgb(120, 0, 0);
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#cash{
+    background-color: aliceblue;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+#change-due{
+    border: 3px dotted lightblue;
+    background-color: aliceblue;
+    border-radius: 5px;
+    display: none;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="box">
+        <input id="search-input" type="text" placeholder="Enter pokemon id or name" required></input>
+        <button id="search-button" type="button">Search</button>
+        <br>
+        <br>
+        <div id="imageContainer">
+            <img src="" alt="sprite1" id="sprite" style="opacity: 0;">
+            <img src="" alt="sprite2" id="spriteBack" style="opacity: 0;">
+        </div>
+        <table>
+            <tr>
+                <td>name</th><td><span id="pokemon-name"> </span></td>
+            </tr>
+            <tr>
+                <td>id</td><td><span id="pokemon-id"> </span></td>
+			</tr>
+            <tr>
+                <td>weight</td><td><span id="weight"> </span></td>
+			</tr>
+            <tr>
+                <td>height</td><td><span id="height"> </span></td>
+			</tr>
+            <tr>
+				<td>types</td><td><span id="types"> </span></td>
+			</tr>
+            <tr>
+                <td>hp</td><td><span id="hp"> </span></td>
+			</tr>
+            <tr>
+                <td>atk</td><td><span id="attack"> </span></td>
+			</tr>
+            <tr>
+                <td>def</td><td><span id="defense"> </span></td>
+			</tr>
+            <tr>
+                <td>s.atk</td><td><span id="special-attack"> </span></td>
+			</tr>
+            <tr>
+                <td>s.def</td><td><span id="special-defense"> </span></td>
+			</tr>
+            <tr>
+                <td>speed</td><td><span id="speed"> </span></td>
+			</tr>
+        </table>
+    </div>
+    <script src="script.js"> </script>
+</body>
+</html>
